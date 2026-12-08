@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subscription Plan Card UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>SUBSCRIPTION PLAN CARD<br>UI UPGRADE</h1><p>HTML | CSS</p></header>
+
+<section class="pricing-section basic-section">
+  <div class="section-title"><span class="section-badge basic-badge">Basic</span><h2>Subscription Plans</h2><small>Clean &amp; Traditional</small></div>
+  <div class="plans basic-plans">
+    <article class="basic-card">
+      <div class="plan-icon basic-icon"><span>♙</span></div>
+      <h3>Free</h3><div class="price"><strong>$0</strong><span>/ month</span></div>
+      <ul><li>5 Projects</li><li>Basic Support</li><li>Community Access</li></ul>
+      <button class="basic-button" data-plan="Basic Free">Select Plan</button>
+    </article>
+    <article class="basic-card">
+      <div class="plan-icon basic-icon"><span>♙</span></div>
+      <h3>Pro</h3><div class="price"><strong>$9</strong><span>/ month</span></div>
+      <ul><li>50 Projects</li><li>Priority Support</li><li>Advanced Analytics</li></ul>
+      <button class="basic-button" data-plan="Basic Pro">Select Plan</button>
+    </article>
+    <article class="basic-card">
+      <div class="plan-icon basic-icon"><span>▦</span></div>
+      <h3>Business</h3><div class="price"><strong>$29</strong><span>/ month</span></div>
+      <ul><li>Unlimited Projects</li><li>Premium Support</li><li>Advanced Analytics</li></ul>
+      <button class="basic-button" data-plan="Basic Business">Select Plan</button>
+    </article>
+  </div>
+</section>
+
+<section class="pricing-section premium-section">
+  <div class="section-heading-row">
+    <div class="section-title"><span class="section-badge premium-badge">Premium</span><h2>Subscription Plans</h2><small>Modern &amp; Advanced</small></div>
+    <div class="billing-toggle" role="group" aria-label="Billing period">
+      <button class="billing-option active" data-period="monthly" aria-pressed="true">Monthly</button>
+      <button class="billing-option" data-period="yearly" aria-pressed="false">Yearly</button>
+    </div>
+  </div>
+  <div class="plans premium-plans">
+    <article class="premium-card starter-card">
+      <div class="premium-body">
+        <div class="premium-icon starter-icon">◉</div>
+        <h3>Free</h3>
+        <div class="premium-price"><strong data-monthly="0" data-yearly="0">$0</strong><span>/ <span class="period-label">month</span></span></div>
+        <p class="premium-description">Everything you need to get started.</p>
+        <div class="premium-action"><button class="premium-button starter-button" data-plan="Free">Start Free <span>→</span></button></div>
+        <div class="premium-features-title">INCLUDES</div>
+        <ul class="premium-features"><li>5 Projects</li><li>Basic Support</li><li>Community Access</li></ul>
+      </div>
+    </article>
+    <article class="premium-card pro-card featured">
+      <div class="premium-body">
+        <div class="premium-icon pro-icon">♙</div>
+        <h3>Pro</h3>
+        <div class="premium-price"><strong data-monthly="12" data-yearly="144">$12</strong><span>/ <span class="period-label">month</span></span></div>
+        <p class="premium-description">More power for growing creators.</p>
+        <div class="premium-action"><button class="premium-button pro-button" data-plan="Pro">Choose Pro <span>→</span></button></div>
+        <div class="premium-features-title">INCLUDES</div>
+        <ul class="premium-features"><li>50 Projects</li><li>Priority Support</li><li>Advanced Analytics</li></ul>
+        <small class="cancel-note">◉ &nbsp;Cancel anytime</small>
+      </div>
+    </article>
+    <article class="premium-card business-card">
+      <div class="premium-body">
+        <div class="premium-icon business-icon">▦</div>
+        <h3>Business</h3>
+        <div class="premium-price"><strong data-monthly="32" data-yearly="384">$32</strong><span>/ <span class="period-label">month</span></span></div>
+        <p class="premium-description">Advanced tools for your entire team.</p>
+        <div class="premium-action"><button class="premium-button business-button" data-plan="Business">Get Started <span>→</span></button></div>
+        <div class="premium-features-title">INCLUDES</div>
+        <ul class="premium-features"><li>Unlimited Projects</li><li>Premium Support</li><li>Advanced Analytics</li></ul>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<section class="code-grid" aria-label="Readable source code from the video">
+  <div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;section class="pricing-section premium-section"&gt;
+  &lt;div class="premium-plans"&gt;
+    &lt;article class="premium-card starter-card"&gt;
+      &lt;div class="premium-body"&gt;
+        &lt;h2&gt;Free&lt;/h2&gt;
+        &lt;div class="premium-price"&gt;
+          &lt;strong&gt;$0&lt;/strong&gt;
+          &lt;span&gt;/ month&lt;/span&gt;
+        &lt;/div&gt;
+        &lt;p class="premium-description"&gt;&lt;/p&gt;
+        &lt;div class="premium-action"&gt;
+          &lt;button class="premium-button starter-button"&gt;&lt;/button&gt;
+        &lt;/div&gt;
+        &lt;div class="premium-features-title"&gt;&lt;/div&gt;
+        &lt;ul class="premium-features"&gt;&lt;/ul&gt;
+      &lt;/div&gt;
+    &lt;/article&gt;
+  &lt;/div&gt;
+&lt;/section&gt;</code></pre></div>
+  <div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.premium-card</em> {
+  background: linear-gradient(145deg,
+    rgba(255,255,255,.98),
+    rgba(249,251,255,.96));
+  border: 1px solid #dfe5ee;
+  border-radius: 22px;
+  box-shadow: 0 16px 38px rgba(43,58,85,.07);
+}
+
+<em>.starter-icon</em> {
+  color: #079b8d;
+  background: linear-gradient(145deg,
+    #e1faf6, #c9f1eb);
+}
+
+<em>.premium-price strong</em> {
+  font-size: 37px;
+  font-weight: 700;
+}
+
+<em>.premium-price span</em> {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+<em>.premium-button</em> {
+  width: 100%;
+  height: 54px;
+  font-weight: 700;
+  border-radius: 15px;
+  font-size: 14px;
+  transition: transform .3s ease,
+    box-shadow .3s ease, background .3s ease;
+}</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
